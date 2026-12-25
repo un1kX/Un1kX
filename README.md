@@ -22,7 +22,7 @@
 
 **Phonolith - Minecraft Mod**\
 The mod expands the potential of sniffers by adding ancient plants, decorative blocks, and elements of the past.\
- [Modrinth](https://modrinth.com/mod/phonolith)  •  [CurseForge](https://www.curseforge.com/minecraft/mc-mods/phonolith)  •  [Source](https://github.com/un1kX/Phonolith)\
+ [Modrinth](https://modrinth.com/mod/phonolith)  •  [CurseForge](https://www.curseforge.com/minecraft/mc-mods/phonolith)  •  [Source](https://github.com/un1kX/Phonolith)\\
 **Tessera - AI Schematic Editor**\
 AI-assisted Minecraft schematic editor powered by Rust and Starlark, featuring procedural generation and real-time 3D preview.\
  [Source](https://github.com/un1kX/Tessera) 
