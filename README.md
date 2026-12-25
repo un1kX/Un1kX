@@ -1,6 +1,6 @@
 # **Un1kX**
 
-![My Skills](https://skillicons.dev/icons?i=java,cs,rust,postgres,docker,pr)
+![My Skills](https://skillicons.dev/icons?i=java,cs,rust,pr,docker,postgres)
 
 ## 📌 About me
 
